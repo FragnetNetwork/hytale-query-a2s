@@ -1,0 +1,15 @@
+{
+  "Group": "Fragnet",
+  "Name": "A2SQuery",
+  "Version": "${revision}",
+  "Authors": [
+    {
+      "Name": "Fragnet",
+      "Url": "https://github.com/FragnetNetwork/hytale-query-a2s"
+    }
+  ],
+  "Website": "https://github.com/FragnetNetwork/hytale-query-a2s",
+  "Main": "com.fragnet.hytale.query.A2SQueryPlugin",
+  "ServerVersion": "*",
+  "Dependencies": {}
+}

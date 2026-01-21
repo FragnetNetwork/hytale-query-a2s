@@ -1,0 +1,9 @@
+target/
+lib/
+*.class
+*.jar
+!lib/*.jar
+*.log
+.idea/
+*.iml
+.DS_Store
